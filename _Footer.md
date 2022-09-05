@@ -1,0 +1,1 @@
+© 2020-2022, Artificial Intelligence Club at Michigan State University. MIT License.
