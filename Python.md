@@ -87,11 +87,8 @@ There are many ways to get Python installed on a Linux machine. Downloading thro
 # Package management
 </summary>
 
-When using Python, you almost always want to import some packages to save time and effort. Consider a simple example of computing the [sample standard deviation](https://en.wikipedia.org/wiki/Standard_deviation),
-$$s_x = \sqrt{\dfrac{1}{n - 1} \sum_{i=1}^n (x_i - \overline{x})^2} \ ,$$
-which can be implemented without importing any libraries as below:
+When using Python, you almost always want to import some packages to save time and effort. Consider a simple example of computing the [sample standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) for a given list `x_list = [2, 3, 5, 7]`, which can be implemented without importing any libraries as below:
 ```python
-x_list = [2, 3, 5, 7]
 n = len(x_list)
 x_mean = sum(x_list) / n
 x_stdev = (sum([(x - x_mean)**2 for x in x_list]) / (n - 1))**0.5 # 2.217355782608345
@@ -101,7 +98,6 @@ But unless this is your home assignment, why would you want to waste your time r
 During actual development, we almost always prefer to use code written by other people, which has probably been optimized and tested for numerous times. In the Python standard library, there exists a package called [`statistics`](https://docs.python.org/3/library/statistics.html), in which we can import and calculate the sample standard deviation with ease:
 ```python
 import statistics
-x_list = [2, 3, 5, 7]
 x_stdev = statistics.stdev(x_list) # 2.217355782608345
 ```
 
