@@ -4,6 +4,8 @@
 - [Package management](#package-management)
   * [Package manager](#package-manager)
   * [Python Package Index](#python-package-index)
+- [Virtual Environment](#virtual-environment)
+  * [The `venv` package](#the-venv-package)
 - [Learning Resources](#learning-resources)
   * [Beginners](#beginners)
   * [Intermediate/Advanced](#intermediate-advanced)
