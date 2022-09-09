@@ -137,6 +137,29 @@ To read more, visit https://realpython.com/what-is-pip/.
 ---
 
 
+<details><summary>
+
+# Virtual Environment
+
+We have already explained the usefulness of packages in Python development in previous [section](#package-management). When developing a real project, you will often find yourself installing numerous packages. Occasionally, some of these packages can only work well with one another for some particular versions.
+
+So here is a hypothetical scenario: You have two projects, project A and project B. Project A, for whatever reason, can only work with pandas of version 1.3 or above. On the other hand, project B can only work with an older version of pandas, version 1.1. How can you deal with this? Use virtual environments!
+
+
+## The `venv` package
+
+[To be written]
+
+To read more, visit https://realpython.com/python-virtual-environments-a-primer/.
+
+</summary>
+
+</details>
+
+
+---
+
+
 <details open><summary>
 
 # Learning Resources
