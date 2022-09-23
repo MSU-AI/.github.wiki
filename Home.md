@@ -9,4 +9,4 @@ Many tech organizations like to have a set of software development guidelines to
 
 > 🚀 **Projects**: We definitely want to organize them as [git](https://git-scm.com/) repositories, and synchronize it to [GitHub](https://stackoverflow.com/questions/13321556/difference-between-git-and-github). You should read all the sections.
 > 
-> Read: [[Python | Python]]
+> Read: [[Python | Python]], [[Visual Studio Code | Visual Studio Code]], [[GitHub | GitHub]]
