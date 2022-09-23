@@ -1,2 +1,4 @@
 - [[Home | Home]]
 - [[Python | Python]]
+- [[Visual Studio Code | Visual Studio Code]]
+- [[GitHub | GitHub]]
