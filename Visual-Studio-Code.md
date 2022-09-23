@@ -22,7 +22,7 @@ Documentations:
 Recommended Extensions:
 - A must for Python development: https://marketplace.visualstudio.com/items?itemName=ms-python.python
   - IntelliSense: e.g. auto-completion, syntax checking, etc.
-  - Jupyter Notebooks: render plots, visualize variables, the `#%%` magic, etc.
+  - Jupyter Notebooks: render plots, visualize variables, the [`#%%` magic](https://code.visualstudio.com/docs/python/jupyter-support-py#_jupyter-code-cells), etc.
   - Environments: Supports venv, conda, pyenv, virtualenv, etc.
 - GitHub Markdown Preview: https://marketplace.visualstudio.com/items?itemName=bierner.markdown-preview-github-styles
 - Remote SSH: https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh
